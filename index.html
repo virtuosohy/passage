@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>狗屁不通文章生成器</title>
+    <style>
+        body { max-width: 800px; margin: 0 auto; padding: 20px; font-family: Arial, sans-serif; line-height: 1.6; }
+        h2 { color: #333; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+        .refresh-button { margin: 20px 0; padding: 10px 20px; background-color: #4CAF50; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; }
+        .refresh-button:hover { background-color: #45a049; }
+    </style>
+</head>
+<body>
+    <h2>{{title}}</h2>
+    <article>{{article}}</article>
+    <button class="refresh-button" onclick="location.href='/refresh'">重新生成文章</button>
+</body>
+</html>
